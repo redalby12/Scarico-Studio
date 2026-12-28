@@ -1,0 +1,122 @@
+{
+  "versione": 18,
+  "preset": "TROFEO_PISTA",
+  "sezioni": [
+    {
+      "nome": "Collettore",
+      "len_mm": 92.8,
+      "d_in_mm": 32.0,
+      "d_out_mm": 33.619706661964834,
+      "angolo_lato_deg": 0.5,
+      "volume_cc": 78.47559664611622,
+      "label": "VINCOLO"
+    },
+    {
+      "nome": "Diffusore 1",
+      "len_mm": 35.87075384970947,
+      "d_in_mm": 33.619706661964834,
+      "d_out_mm": 39.8806752066761,
+      "angolo_lato_deg": 4.987635524636198,
+      "volume_cc": 38.141585828747395,
+      "label": "VINCOLO"
+    },
+    {
+      "nome": "Diffusore 2",
+      "len_mm": 77.71996667437054,
+      "d_in_mm": 39.8806752066761,
+      "d_out_mm": 53.96226788665956,
+      "angolo_lato_deg": 5.176401383883263,
+      "volume_cc": 135.39828279978488,
+      "label": "VINCOLO"
+    },
+    {
+      "nome": "Diffusore 3",
+      "len_mm": 92.66611411174948,
+      "d_in_mm": 53.96226788665956,
+      "d_out_mm": 71.27965614489418,
+      "angolo_lato_deg": 5.33820069180932,
+      "volume_cc": 287.21643071245836,
+      "label": "VINCOLO"
+    },
+    {
+      "nome": "Diffusore 4",
+      "len_mm": 92.66611411174948,
+      "d_in_mm": 71.27965614489418,
+      "d_out_mm": 89.12512,
+      "angolo_lato_deg": 5.499999999735377,
+      "volume_cc": 470.0818944718809,
+      "label": "VINCOLO"
+    },
+    {
+      "nome": "Pancia",
+      "len_mm": 119.85056720720482,
+      "d_in_mm": 89.12512,
+      "d_out_mm": 89.12512,
+      "angolo_lato_deg": 0,
+      "volume_cc": 747.7049061000698,
+      "label": "STIMA"
+    },
+    {
+      "nome": "Controcono",
+      "len_mm": 140.55550685662993,
+      "d_in_mm": 89.12512,
+      "d_out_mm": 19.036272373650924,
+      "angolo_lato_deg": 14.0,
+      "volume_cc": 368.057234477709,
+      "label": "CORRELAZIONE"
+    },
+    {
+      "nome": "Stinger",
+      "len_mm": 228.4352684838111,
+      "d_in_mm": 19.036272373650924,
+      "d_out_mm": 19.036272373650924,
+      "angolo_lato_deg": 0,
+      "volume_cc": 65.01549265536198,
+      "label": "CORRELAZIONE"
+    }
+  ],
+  "warnings": [
+    "Pancia ridotta da 92.8 a 89.1 mm per rispettare 5.5°/lato.",
+    "Volume pancia 9.7×Vd fuori campo 10-20.",
+    "Area-tempo scarico sotto target Blair: alza/allarga la luce o scendi di regime.",
+    "Blowdown insufficiente: pressione non scende prima dei travasi."
+  ],
+  "checks": {
+    "l_tuned_mm": 659.334969205205,
+    "l_build_mm": 599.2528360360241,
+    "rpm": 12800.0,
+    "ed": 196.0,
+    "dp_bar": 0.11999999999943611,
+    "mach": 0.3009736904971731,
+    "belly_xvd": 9.710453325974933,
+    "stinger_ratio": 0.5948835116765914,
+    "ta_ex": 0.00013868730798721158,
+    "ta_bd": 8.552766325634042e-06
+  },
+  "totali": {
+    "l_tot_mm": 880.5642912952248,
+    "v_tot_cc": 2190.0914236921285,
+    "belly_d_mm": 89.12512,
+    "belly_len_mm": 119.85056720720482,
+    "stinger_d_mm": 19.036272373650924,
+    "stinger_len_mm": 228.4352684838111,
+    "flange_d_mm": 32.0,
+    "d_hend_mm": 33.619706661964834
+  },
+  "input": {
+    "cc": 77,
+    "preset": "TROFEO_PISTA",
+    "rpm": 12800,
+    "flange_d": 32,
+    "t_gas_c": 680,
+    "ex_dur": 200.0,
+    "tr_dur": 132.0,
+    "ex_area": 506.0,
+    "stroke": 39.2,
+    "rod_len": 85.0,
+    "deck": 0.8,
+    "int_duct": 40,
+    "fasature_path": "tpr77_am6_fasature.json",
+    "overrides": {}
+  }
+}

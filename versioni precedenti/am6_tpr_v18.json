@@ -1,0 +1,117 @@
+{
+  "versione": 18,
+  "preset": "TROFEO_PISTA",
+  "sezioni": [
+    {
+      "nome": "Collettore",
+      "len_mm": 92.8,
+      "d_in_mm": 32.0,
+      "d_out_mm": 33.619706661964834,
+      "angolo_lato_deg": 0.5,
+      "volume_cc": 78.47559664611622,
+      "label": "VINCOLO"
+    },
+    {
+      "nome": "Diffusore 1",
+      "len_mm": 40.69729940365011,
+      "d_in_mm": 33.619706661964834,
+      "d_out_mm": 40.918490426272726,
+      "angolo_lato_deg": 5.124099162554133,
+      "volume_cc": 44.538859241084374,
+      "label": "VINCOLO"
+    },
+    {
+      "nome": "Diffusore 2",
+      "len_mm": 88.17748204124193,
+      "d_in_mm": 40.918490426272726,
+      "d_out_mm": 57.162311582943694,
+      "angolo_lato_deg": 5.262588944615354,
+      "volume_cc": 168.07700382048003,
+      "label": "VINCOLO"
+    },
+    {
+      "nome": "Diffusore 3",
+      "len_mm": 105.13469012609613,
+      "d_in_mm": 57.162311582943694,
+      "d_out_mm": 76.96936151199517,
+      "angolo_lato_deg": 5.3812944720964,
+      "volume_cc": 374.09675721656777,
+      "label": "VINCOLO"
+    },
+    {
+      "nome": "Diffusore 4",
+      "len_mm": 105.13469012609613,
+      "d_in_mm": 76.96936151199517,
+      "d_out_mm": 97.216,
+      "angolo_lato_deg": 5.499999999577447,
+      "volume_cc": 629.1449886745332,
+      "label": "VINCOLO"
+    },
+    {
+      "nome": "Pancia",
+      "len_mm": 133.14195280629096,
+      "d_in_mm": 97.216,
+      "d_out_mm": 97.216,
+      "angolo_lato_deg": 0,
+      "volume_cc": 988.2806667597416,
+      "label": "STIMA"
+    },
+    {
+      "nome": "Controcono",
+      "len_mm": 158.71064829203016,
+      "d_in_mm": 97.216,
+      "d_out_mm": 18.07398206280331,
+      "angolo_lato_deg": 14.0,
+      "volume_cc": 479.270817129911,
+      "label": "CORRELAZIONE"
+    },
+    {
+      "nome": "Stinger",
+      "len_mm": 216.88778475363972,
+      "d_in_mm": 18.07398206280331,
+      "d_out_mm": 18.07398206280331,
+      "angolo_lato_deg": 0,
+      "volume_cc": 55.64583558578308,
+      "label": "CORRELAZIONE"
+    }
+  ],
+  "warnings": [
+    "Pancia ridotta da 99.2 a 97.2 mm per rispettare 5.5°/lato."
+  ],
+  "checks": {
+    "l_tuned_mm": 684.9268912966546,
+    "l_build_mm": 665.7097640314548,
+    "rpm": 12500.0,
+    "ed": 200.0,
+    "dp_bar": 0.11999999999943611,
+    "mach": 0.30057938566019893,
+    "belly_xvd": 12.834813854022618,
+    "stinger_ratio": 0.5648119394626034
+  },
+  "totali": {
+    "l_tot_mm": 940.6845475490451,
+    "v_tot_cc": 2817.530525074217,
+    "belly_d_mm": 97.216,
+    "belly_len_mm": 133.14195280629096,
+    "stinger_d_mm": 18.07398206280331,
+    "stinger_len_mm": 216.88778475363972,
+    "flange_d_mm": 32.0,
+    "d_hend_mm": 33.619706661964834
+  },
+  "input": {
+    "cc": 77.0,
+    "preset": "TROFEO_PISTA",
+    "rpm": null,
+    "flange_d": 32.0,
+    "t_gas_c": null,
+    "ex_dur": 200.0,
+    "tr_dur": 132.0,
+    "ex_area": 506.0,
+    "stroke": 39.2,
+    "rod_len": 85.0,
+    "deck": 0.8,
+    "int_duct": 0.0,
+    "fasature_path": "",
+    "overrides": {}
+  }
+}

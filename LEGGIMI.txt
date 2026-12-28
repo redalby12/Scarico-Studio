@@ -1,0 +1,9 @@
+SCARICO STUDIO 2T
+
+1. Estrai tutta la cartella (non avviare i file da dentro lo zip).
+2. Doppio clic su "Avvia Scarico Studio.py". La prima volta scarica le librerie (serve internet).
+3. Se si apre un editor: tasto destro sul file, Apri con, Python.
+4. In alternativa usa "Avvia Scarico Studio.bat".
+
+Fasature da sole: doppio clic su diagramma_fasature.py.
+I calcoli non sono validati al banco.

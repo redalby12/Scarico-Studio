@@ -1,0 +1,21 @@
+REPORT ESPANSIONE v18 - preset TROFEO_PISTA
+Accordo: L_tuned=685 mm [CORRELAZIONE], rpm=12500, Ed=200.0
+
+Collettore   L=   92.8  D_in=  32.0  D_out=  33.6  ang= 0.50°/lato  V=   78.5 cc  [VINCOLO]
+Diffusore 1  L=   40.7  D_in=  33.6  D_out=  40.9  ang= 5.12°/lato  V=   44.5 cc  [VINCOLO]
+Diffusore 2  L=   88.2  D_in=  40.9  D_out=  57.2  ang= 5.26°/lato  V=  168.1 cc  [VINCOLO]
+Diffusore 3  L=  105.1  D_in=  57.2  D_out=  77.0  ang= 5.38°/lato  V=  374.1 cc  [VINCOLO]
+Diffusore 4  L=  105.1  D_in=  77.0  D_out=  97.2  ang= 5.50°/lato  V=  629.1 cc  [VINCOLO]
+Pancia       L=  133.1  D_in=  97.2  D_out=  97.2  ang= 0.00°/lato  V=  988.3 cc  [STIMA]
+Controcono   L=  158.7  D_in=  97.2  D_out=  18.1  ang=14.00°/lato  V=  479.3 cc  [CORRELAZIONE]
+Stinger      L=  216.9  D_in=  18.1  D_out=  18.1  ang= 0.00°/lato  V=   55.6 cc  [CORRELAZIONE]
+
+Totale L=941 mm  V=2818 cc
+Pancia 97.2 mm = 12.8×Vd [STIMA]
+Stinger 18.1 mm, dp=0.120 bar [STIMA target]
+Rapporto stinger/flangia=0.56, Mach=0.30
+
+AVVISI:
+ - Pancia ridotta da 99.2 a 97.2 mm per rispettare 5.5°/lato.
+
+ONESTA': calibrazione onda (-90C, -4%), target dp, k e drop T sono correlazioni empiriche non validate al banco; Sutherland con costanti aria e' approssimazione per gas combusti. Nessuna CFD.

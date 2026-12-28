@@ -1,0 +1,90 @@
+{
+  "cilindro": {
+    "alesaggio": 50.0,
+    "corsa": 39.2,
+    "biella": 85.0,
+    "piano_cielo": 0.8
+  },
+  "luci": [
+    {
+      "nome": "Scarico",
+      "tipo": "scarico",
+      "angolo": 0.0,
+      "durata": 196.0,
+      "larghezza": 28.0,
+      "larghezza_inf": 25.0,
+      "spostamento_inf": 0.0,
+      "altezza": 19.73,
+      "finestre": 1,
+      "traversino": 0.0,
+      "raggio_sup": 4.0,
+      "raggio_inf": 3.0,
+      "tetto": "arco",
+      "sagitta": 2.0
+    },
+    {
+      "nome": "Booster DX",
+      "tipo": "ausiliario",
+      "angolo": 62,
+      "durata": 168.0,
+      "larghezza": 8.0,
+      "larghezza_inf": 6.0,
+      "spostamento_inf": 0.0,
+      "altezza": 7.0,
+      "finestre": 1,
+      "traversino": 0.0,
+      "raggio_sup": 1.5,
+      "raggio_inf": 1.0,
+      "tetto": "piatto",
+      "sagitta": 0.0
+    },
+    {
+      "nome": "Booster SX",
+      "tipo": "ausiliario",
+      "angolo": -62,
+      "durata": 168.0,
+      "larghezza": 8.0,
+      "larghezza_inf": 6.0,
+      "spostamento_inf": 0.0,
+      "altezza": 7.0,
+      "finestre": 1,
+      "traversino": 0.0,
+      "raggio_sup": 1.5,
+      "raggio_inf": 1.0,
+      "tetto": "piatto",
+      "sagitta": 0.0
+    },
+    {
+      "nome": "Travaso DX",
+      "tipo": "travaso",
+      "angolo": 110.0,
+      "durata": 132.0,
+      "larghezza": 11.25,
+      "larghezza_inf": 11.25,
+      "spostamento_inf": 0.0,
+      "altezza": 15.0,
+      "finestre": 1,
+      "traversino": 0.0,
+      "raggio_sup": 2.5,
+      "raggio_inf": 2.0,
+      "tetto": "piatto",
+      "sagitta": 0.0
+    },
+    {
+      "nome": "Travaso SX",
+      "tipo": "travaso",
+      "angolo": -110.0,
+      "durata": 132.0,
+      "larghezza": 11.25,
+      "larghezza_inf": 11.25,
+      "spostamento_inf": 0.0,
+      "altezza": 15.0,
+      "finestre": 1,
+      "traversino": 0.0,
+      "raggio_sup": 2.5,
+      "raggio_inf": 2.0,
+      "tetto": "piatto",
+      "sagitta": 0.0
+    }
+  ]
+}

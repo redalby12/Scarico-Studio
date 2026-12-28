@@ -1,0 +1,86 @@
+=== SCARICO 2T PERFETTO v19 - exhaust_model v9 (onde acustiche) ===
+=== ESPANSIONE 2T - REPORT DI CALCOLO ===
+Motore: 99.8 cc | alesaggio 52.0 x corsa 47 mm | biella 95 mm | vel. media pistone 20.4 m/s
+Utilizzo: Gara Estrema (alti giri) | Carattere: Allungo Estremo (Volume Ridotto)
+Silenziatore: Silenziatore Race corto | Carter: Media / Sport (~1.35:1)
+Cilindro: Alluminio - Liquido (LC) | Pistone: Monofascia | Squish: 0.8 mm
+
+--- LUCI E TERMODINAMICA ---
+Scarico 194° / Travasi 132° | Blowdown: 31.0°
+Luce scarico: 23.5 x 27.7 mm (53% alesaggio)
+Compressione effettiva allo scarico: 8.26:1 | rapporto di erogazione 1.05 (stimato) | portata gas 29.5 g/s (aria 20 °C)
+EGT: luce 746 -> flangia 737 (stimata) -> spillo 579 -> uscita 557 °C
+Raffreddamento: modello fisico non tarato (coefficiente x1.00)
+Velocita' del suono in flangia: 619 m/s | velocita' media dell'onda fino al punto di riflessione: 577 m/s EFFETTIVA (il fronte fisico e' 610 m/s) = 517 m/s nella convenzione di Jennings (dall'apertura al centro controcono; lui usa 510 m/s)
+Il picco dell'impulso parte 16° dopo l'apertura: tempo di volo disponibile 2.179 ms su 2.369 ms di scarico
+Ampiezza impulso Δp/p = 0.08 (costante empirica del modello) | pancia 101.4 mm = 3.17 x flangia (rapporto aree 10.0)
+Contropressione media: 0.170 bar | regime di accordo: 13650 RPM (target 13000 + 5%)
+
+--- GEOMETRIA (Ø INIZIALE -> FINALE | LUNGHEZZA | ANGOLO PER LATO | TEMPERATURA GAS) ---
+Collettore           32.00 ->   33.76 mm |   48.00 mm |   1.05° |  737 ->  727 °C
+Raccordo diffusore   33.76 ->   37.27 mm |   47.16 mm |   2.13° |  727 ->  716 °C
+Diffusore A          37.27 ->   50.82 mm |  102.18 mm |   3.79° |  716 ->  691 °C
+Diffusore B          50.82 ->   73.05 mm |  121.83 mm |   5.21° |  691 ->  658 °C
+Diffusore C          73.05 ->  101.39 mm |  121.83 mm |   6.64° |  658 ->  625 °C
+Pancia              101.39 ->  101.39 mm |   66.51 mm |   0.00° |  625 ->  607 °C
+Controcono          101.39 ->   21.66 mm |  130.00 mm |  17.05° |  607 ->  579 °C
+Spillo               21.66 ->   21.66 mm |  194.95 mm |   0.00° |  579 ->  557 °C
+
+--- RIEPILOGO ---
+Lunghezza accordata (finestra scarico -> punto di riflessione del controcono): 628.6 mm
+  di cui 40.0 mm dentro il cilindro (condotto fino alla flangia)
+Lunghezza costruttiva (flangia -> punto di riflessione):                 588.6 mm
+Centro geometrico del controcono: 612.5 mm dal pistone (la riflessione cade +16 mm oltre)
+Formula Bell/Jennings (510 m/s, al centro controcono): 604.7 mm (centro controcono qui +1.3% = gas caldo/freddo +102 / raffreddamento tubo -23 / partenza picco -55 / baricentro -16 mm)
+A temperatura costante (= EGT flangia) la riflessione sarebbe a: 650.1 mm (+21 mm dovuti al raffreddamento)
+Lunghezza totale flangia -> fine spillo: 832.4 mm
+Diametro pancia: 101.4 mm (rapporto aree 10.0) | spillo: 21.7 mm (0.68 x flangia, Mach medio 0.29)
+Volume espansione: 2.33 L senza spillo (23 x cilindrata), 2.40 L con lo spillo
+
+--- DIAGRAMMA DI FASE (gradi dopo apertura scarico, a 13000 RPM target; accordo a 13650 RPM) ---
+Travasi aprono 31° | PMI 97° | travasi chiudono 163° | scarico chiude 194°
+Depressione riflessa: 43° -> 154°
+Pressione di ritorno: 163° -> 200° (picco 186°)
+
+--- BANDA DI UTILIZZO (solo accordo dell'onda: non e' una curva di potenza) ---
+Banda di accordo: 13104 - 14622 RPM | picco 13650 RPM
+    RPM | picco ritorno | anticipo su chiusura | sincronismo (0-1) | depressione al PMI
+   7150 |          110° |                 +84° |              0.00 | NO
+   7800 |          118° |                 +76° |              0.00 | si
+   8450 |          126° |                 +68° |              0.00 | si
+   9100 |          135° |                 +59° |              0.00 | si
+   9750 |          143° |                 +51° |              0.00 | si
+  10400 |          151° |                 +43° |              0.00 | si
+  11050 |          160° |                 +34° |              0.00 | si
+  11700 |          168° |                 +26° |              0.00 | si
+  12350 |          177° |                 +17° |              0.00 | si
+  13000 |          186° |                  +8° |              0.40 | si
+  13650 |          194° |                  -0° |              0.99 | si
+  14300 |          203° |                  -9° |              0.64 | si
+  14950 |          212° |                 -18° |              0.32 | si
+Sincronismo = 1 se il picco di ritorno arriva esattamente alla chiusura, 0 se l'onda e' gia' passata o non e' ancora arrivata: e' un indice di fase, non un'ampiezza di pressione.
+
+--- VERIFICHE ---
+[!]   Modello empirico di prima approssimazione NON validato al banco: i preset di utilizzo/caratere, la stima EGT, il ritardo d'onda e l'ampiezza dell'impulso sono costanti documentate ricavate dalla letteratura (Bell, Jennings), non misure sul tuo motore.
+[i]   EGT flangia stimata 737 °C (empirica: fasatura, compressione, velocita' pistone 20.4 m/s, alesaggio, DR). Con una misura reale in flangia il calcolo migliora.
+[i]   Portata gas 29.5 g/s con rapporto di erogazione 1.05 (stimato da tipologia e carter: se lo conosci impostalo).
+[i]   Temperatura gas: luce 746 °C → flangia 737 °C → spillo 579 °C; a temperatura costante (= EGT flangia) la riflessione sarebbe a 650 mm (+21 mm dovuti al solo raffreddamento).
+[i]   Raffreddamento da modello fisico (convezione interna pulsante + aria esterna + irraggiamento), non tarato: con una 2ª sonda di temperatura il profilo termico diventa reale.
+[OK]  Flangia/luce: rapporto aree 1.24 (ideale 1.0-1.25).
+[OK]  Luce scarico: 23.5 mm di altezza x 27.7 mm di larghezza (53% dell'alesaggio).
+[OK]  Blowdown 31° nel campo tipico.
+[OK]  Diffusore risultante: 4.9°/lato medio (da Ø33.8 a Ø101.4 mm in 393 mm), coni a 2.1, 3.8, 5.2, 6.6°/lato.
+[!]   Collettore bloccato al minimo costruttivo (48 mm): per far tornare la depressione al 47% della fase di scarico il collettore dovrebbe essere piu' corto. Il diffusore e' molto lungo: scegli un carattere piu' allungato o abbassa il regime.
+[i]   Controcono 17.0°/lato = 3.5 volte il diffusore: di solito 1.5-2.5 volte. Piu' ripido = picco piu' forte ma banda piu' stretta.
+[OK]  Rapporto aree pancia/flangia 10.0 (Bell classico 5-8, pipe moderne 8-15).
+[!]   Pancia limitata a Ø101.4 mm = 1.95 x alesaggio (52.0 mm): la portata della luce (Ø28.8 mm, 650 mm²) ne chiederebbe Ø104.1 e un tubo cosi' non sta intorno a questo cilindro. E' il caso dei 50 con la luce larga 2/3 dell'alesaggio e dei 125 con la luce grande: il diffusore viene meno progressivo e il controcono piu' ripido a parita' di lunghezza accordata. Bell lo dice chiaro: 'si deve accontentarsi di una camera meno che perfetta'.
+[i]   Spillo Ø21.7 mm = 0.68 × Ø flangia (calcolato per 0.17 bar): contropressione media risultante 0.170 bar (orifizio Cd 0.82 con pulsazione ±80%, stima), Mach medio 0.29, Mach del getto 0.49.
+[i]   Lunghezza accordata = punto di riflessione effettivo del controcono, a 629 mm dal cielo del pistone (40 dei quali dentro il cilindro, quindi 589 mm dalla flangia): 16 mm oltre il centro geometrico (613 mm), perche' il cono riflette di piu' dove si stringe. Il modello usa il baricentro di riflessione del controcono; Bell e Jennings usano il centro geometrico dello stesso cono: per questo la lunghezza nominale puo' differire di qualche decina di mm senza essere sbagliata.
+[i]   Velocita' dell'onda: 577 m/s e' quella EFFETTIVA (fronte fisico 610 m/s rallentata del 5.5% per tenere conto che il picco arriva prima della parte dell'impulso che fa il lavoro utile). Misurata come fa Jennings (dall'apertura della luce al centro del controcono) la stessa onda vale 517 m/s, contro i suoi 510 m/s.
+[i]   Confronto Bell/Jennings: la sua regola darebbe 605 mm fino al centro del controcono, qui 613 mm (+1.3%). Scomposizione della differenza: gas a 737°C e onda di ampiezza 0.08, invece del suo 510 m/s (= ~450 °C) → +102 mm; raffreddamento lungo il tubo (737 → 579°C) → -23 mm; il picco di pressione parte 16° dopo l'apertura della luce → -55 mm; riflessione nel baricentro e non al centro geometrico → -16 mm. La voce che si muove di piu' tra una cilindrata e l'altra e' la temperatura dei gas: ±100 °C di EGT in flangia vale ±30 mm di accordo (0,5 x L / T): con una termocoppia misurata l'errore cade, con la stima empirica no. Bell e' una regola empirica: e' un ordine di grandezza, non una verifica.
+[i]   Misure pubblicate (A.G. Bell cap.4, tubi reali quotati in mm) → pancia Ø101.4 = 3.52 x Ø luce (Bell 2,2-2,9: sopra; lui stesso avvisa che sopra Ø110 molti telai non ci stanno) | collettore 3.1 x Ø luce dal pistone (Bell 6,5-8,5: sotto) | diffusore medio 4.9°/lato (Bell 6,5-7,5: sotto) | controcono 17.0°/lato (Bell 9,5-12,0: sopra) | spillo Ø21.7 x 195 mm (Bell tab.4.6 '100' cc: Ø19-21 su 230-250 mm).
+[OK]  Depressione riflessa da 43° a 154°: copre il PMI (97°) e aiuta il lavaggio (travasi aperti a 31°).
+[i]   Picco di pressione del controcono a 186°, chiusura scarico a 194° (anticipo 8° al regime target 13000 RPM: voluto, perche' per 'Gara Estrema (alti giri)' l'espansione e' accordata a 13650 RPM (+5%) e copre l'allungo oltre il picco).
+[i]   Banda di accordo dell'onda (indice di sincronismo ≥ 0,5 alla chiusura): 13104-14622 RPM. Sotto 7667 RPM la depressione non copre piu' il PMI. E' solo sincronismo d'onda: non considera travasi, carburazione, accensione ne' risonanze del carter, quindi non e' una curva di potenza.
+
+Nota: modello di PRIMA approssimazione, non validato al banco. Per la messa a punto finale servono prove reali: misura l'EGT in flangia (ed eventualmente una seconda sonda) e confronta l'erogazione con la banda prevista.

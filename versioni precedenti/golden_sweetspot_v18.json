@@ -1,0 +1,1051 @@
+{
+  "125_COPPIA_MEDI": {
+    "checks": {
+      "belly_xvd": 10.082818889408772,
+      "dp_bar": 0.09999999999990905,
+      "ed": 200.0,
+      "l_build_mm": 835.7971179946566,
+      "l_tuned_mm": 896.5799907294568,
+      "mach": 0.272497233077957,
+      "rpm": 8500.0,
+      "stinger_ratio": 0.5545063391105178
+    },
+    "input": {
+      "cc": 125,
+      "deck": 0.8,
+      "ex_area": 506.0,
+      "ex_dur": 200.0,
+      "fasature_path": "",
+      "flange_d": 32,
+      "int_duct": 40.0,
+      "overrides": {},
+      "preset": "COPPIA_MEDI",
+      "rod_len": 85.0,
+      "rpm": null,
+      "stroke": 39.2,
+      "t_gas_c": null,
+      "tr_dur": 132.0
+    },
+    "preset": "COPPIA_MEDI",
+    "sezioni": [
+      {
+        "angolo_lato_deg": 2.1,
+        "d_in_mm": 32.0,
+        "d_out_mm": 40.91773916653906,
+        "label": "VINCOLO",
+        "len_mm": 121.6,
+        "nome": "Collettore",
+        "volume_cc": 127.58209097040329
+      },
+      {
+        "angolo_lato_deg": 1.3713695366474055,
+        "d_in_mm": 40.91773916653906,
+        "d_out_mm": 42.95066335337899,
+        "label": "VINCOLO",
+        "len_mm": 42.45964686267751,
+        "nome": "Diffusore 1",
+        "volume_cc": 58.65270661001222
+      },
+      {
+        "angolo_lato_deg": 2.4379902873731654,
+        "d_in_mm": 42.95066335337899,
+        "d_out_mm": 50.78441923493814,
+        "label": "VINCOLO",
+        "len_mm": 91.99590153580128,
+        "nome": "Diffusore 2",
+        "volume_cc": 159.07892159710954
+      },
+      {
+        "angolo_lato_deg": 3.352236645138103,
+        "d_in_mm": 50.78441923493814,
+        "d_out_mm": 63.63417295270324,
+        "label": "VINCOLO",
+        "len_mm": 109.68742106191691,
+        "nome": "Diffusore 3",
+        "volume_cc": 283.1404477130315
+      },
+      {
+        "angolo_lato_deg": 4.26648300290304,
+        "d_in_mm": 63.63417295270324,
+        "d_out_mm": 80.0,
+        "label": "VINCOLO",
+        "len_mm": 109.68742106191691,
+        "nome": "Diffusore 4",
+        "volume_cc": 446.24938951421115
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 80.0,
+        "d_out_mm": 80.0,
+        "label": "STIMA",
+        "len_mm": 250.73913539839697,
+        "nome": "Pancia",
+        "volume_cc": 1260.3523611760966
+      },
+      {
+        "angolo_lato_deg": 10.0,
+        "d_in_mm": 80.0,
+        "d_out_mm": 17.74420285153657,
+        "label": "CORRELAZIONE",
+        "len_mm": 176.53508526694435,
+        "nome": "Controcono",
+        "volume_cc": 375.9454276164411
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 17.74420285153657,
+        "d_out_mm": 17.74420285153657,
+        "label": "CORRELAZIONE",
+        "len_mm": 230.6746370699754,
+        "nome": "Stinger",
+        "volume_cc": 57.04304687814994
+      }
+    ],
+    "totali": {
+      "belly_d_mm": 80.0,
+      "belly_len_mm": 250.73913539839697,
+      "d_hend_mm": 40.91773916653906,
+      "flange_d_mm": 32.0,
+      "l_tot_mm": 1133.3792482576293,
+      "stinger_d_mm": 17.74420285153657,
+      "stinger_len_mm": 230.6746370699754,
+      "v_tot_cc": 2768.044392075455
+    },
+    "versione": 18,
+    "warnings": []
+  },
+  "125_STRADA_SPORTIVA": {
+    "checks": {
+      "belly_xvd": 9.151510173884102,
+      "dp_bar": 0.11000000000194632,
+      "ed": 200.0,
+      "l_build_mm": 725.6995779503278,
+      "l_tuned_mm": 786.482450685128,
+      "mach": 0.28708335457289297,
+      "rpm": 10000.0,
+      "stinger_ratio": 0.6136947546186258
+    },
+    "input": {
+      "cc": 125,
+      "deck": 0.8,
+      "ex_area": 506.0,
+      "ex_dur": 200.0,
+      "fasature_path": "",
+      "flange_d": 32,
+      "int_duct": 40.0,
+      "overrides": {},
+      "preset": "STRADA_SPORTIVA",
+      "rod_len": 85.0,
+      "rpm": null,
+      "stroke": 39.2,
+      "t_gas_c": null,
+      "tr_dur": 132.0
+    },
+    "preset": "STRADA_SPORTIVA",
+    "sezioni": [
+      {
+        "angolo_lato_deg": 2.1,
+        "d_in_mm": 32.0,
+        "d_out_mm": 40.448384473563316,
+        "label": "VINCOLO",
+        "len_mm": 115.2,
+        "nome": "Collettore",
+        "volume_cc": 119.2625007913289
+      },
+      {
+        "angolo_lato_deg": 2.359996876383312,
+        "d_in_mm": 40.448384473563316,
+        "d_out_mm": 43.6801103316774,
+        "label": "VINCOLO",
+        "len_mm": 39.2075782204612,
+        "nome": "Diffusore 1",
+        "volume_cc": 54.51295373577551
+      },
+      {
+        "angolo_lato_deg": 3.5168401325709744,
+        "d_in_mm": 43.6801103316774,
+        "d_out_mm": 54.12173310700607,
+        "label": "VINCOLO",
+        "len_mm": 84.94975281099929,
+        "nome": "Diffusore 2",
+        "volume_cc": 160.15224987159635
+      },
+      {
+        "angolo_lato_deg": 4.508420066446114,
+        "d_in_mm": 54.12173310700607,
+        "d_out_mm": 70.09448798913007,
+        "label": "VINCOLO",
+        "len_mm": 101.28624373619145,
+        "nome": "Diffusore 3",
+        "volume_cc": 308.54896144473474
+      },
+      {
+        "angolo_lato_deg": 5.500000000321253,
+        "d_in_mm": 70.09448798913007,
+        "d_out_mm": 89.59999999999998,
+        "label": "VINCOLO",
+        "len_mm": 101.28624373619145,
+        "nome": "Diffusore 4",
+        "volume_cc": 509.6999346893921
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 89.6,
+        "d_out_mm": 89.6,
+        "label": "STIMA",
+        "len_mm": 181.42489448758195,
+        "nome": "Pancia",
+        "volume_cc": 1143.9387717355128
+      },
+      {
+        "angolo_lato_deg": 12.0,
+        "d_in_mm": 89.6,
+        "d_out_mm": 19.638232147796025,
+        "label": "CORRELAZIONE",
+        "len_mm": 164.57211977491028,
+        "nome": "Controcono",
+        "volume_cc": 438.3199685559355
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 19.638232147796025,
+        "d_out_mm": 19.638232147796025,
+        "label": "CORRELAZIONE",
+        "len_mm": 247.4417250622299,
+        "nome": "Stinger",
+        "volume_cc": 74.94930246285296
+      }
+    ],
+    "totali": {
+      "belly_d_mm": 89.6,
+      "belly_len_mm": 181.42489448758195,
+      "d_hend_mm": 40.448384473563316,
+      "flange_d_mm": 32.0,
+      "l_tot_mm": 1035.3685578285654,
+      "stinger_d_mm": 19.638232147796025,
+      "stinger_len_mm": 247.4417250622299,
+      "v_tot_cc": 2809.3846432871287
+    },
+    "versione": 18,
+    "warnings": [
+      "Volume pancia 9.2×Vd fuori campo 10-20."
+    ]
+  },
+  "125_TROFEO_PISTA": {
+    "checks": {
+      "belly_xvd": 6.709154456460396,
+      "dp_bar": 0.11999999999943611,
+      "ed": 200.0,
+      "l_build_mm": 619.9575791658289,
+      "l_tuned_mm": 680.7404519006291,
+      "mach": 0.3021753716428962,
+      "rpm": 12500.0,
+      "stinger_ratio": 0.7475260500716143
+    },
+    "input": {
+      "cc": 125,
+      "deck": 0.8,
+      "ex_area": 506.0,
+      "ex_dur": 200.0,
+      "fasature_path": "",
+      "flange_d": 32,
+      "int_duct": 40.0,
+      "overrides": {},
+      "preset": "TROFEO_PISTA",
+      "rod_len": 85.0,
+      "rpm": null,
+      "stroke": 39.2,
+      "t_gas_c": null,
+      "tr_dur": 132.0
+    },
+    "preset": "TROFEO_PISTA",
+    "sezioni": [
+      {
+        "angolo_lato_deg": 0.5,
+        "d_in_mm": 32.0,
+        "d_out_mm": 33.619706661964834,
+        "label": "VINCOLO",
+        "len_mm": 92.8,
+        "nome": "Collettore",
+        "volume_cc": 78.47559664611622
+      },
+      {
+        "angolo_lato_deg": 4.977236532334698,
+        "d_in_mm": 33.619706661964834,
+        "d_out_mm": 40.28623072765203,
+        "label": "VINCOLO",
+        "len_mm": 38.27449315765956,
+        "nome": "Diffusore 1",
+        "volume_cc": 41.15989797440644
+      },
+      {
+        "angolo_lato_deg": 5.169833599142597,
+        "d_in_mm": 40.28623072765203,
+        "d_out_mm": 55.29227884087502,
+        "label": "VINCOLO",
+        "len_mm": 82.92806850826238,
+        "nome": "Diffusore 2",
+        "volume_cc": 149.97048010430794
+      },
+      {
+        "angolo_lato_deg": 5.334916799263655,
+        "d_in_mm": 55.29227884087502,
+        "d_out_mm": 73.75869166743972,
+        "label": "VINCOLO",
+        "len_mm": 98.87577399062053,
+        "nome": "Diffusore 3",
+        "volume_cc": 325.53407377246634
+      },
+      {
+        "angolo_lato_deg": 5.49999999938471,
+        "d_in_mm": 73.75869166743972,
+        "d_out_mm": 92.8,
+        "label": "VINCOLO",
+        "len_mm": 98.87577399062053,
+        "nome": "Diffusore 4",
+        "volume_cc": 540.9315122884435
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 92.8,
+        "d_out_mm": 92.8,
+        "label": "STIMA",
+        "len_mm": 123.99151583316578,
+        "nome": "Pancia",
+        "volume_cc": 838.6443070575496
+      },
+      {
+        "angolo_lato_deg": 14.0,
+        "d_in_mm": 92.8,
+        "d_out_mm": 23.92083360229166,
+        "label": "CORRELAZIONE",
+        "len_mm": 138.1296236528857,
+        "nome": "Controcono",
+        "volume_cc": 412.39068007213586
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 23.92083360229166,
+        "d_out_mm": 23.92083360229166,
+        "label": "CORRELAZIONE",
+        "len_mm": 287.05000322749993,
+        "nome": "Stinger",
+        "volume_cc": 129.0030735108521
+      }
+    ],
+    "totali": {
+      "belly_d_mm": 92.8,
+      "belly_len_mm": 123.99151583316578,
+      "d_hend_mm": 33.619706661964834,
+      "flange_d_mm": 32.0,
+      "l_tot_mm": 960.9252523607145,
+      "stinger_d_mm": 23.92083360229166,
+      "stinger_len_mm": 287.05000322749993,
+      "v_tot_cc": 2516.109621426278
+    },
+    "versione": 18,
+    "warnings": [
+      "Volume pancia 6.7×Vd fuori campo 10-20."
+    ]
+  },
+  "50_COPPIA_MEDI": {
+    "checks": {
+      "belly_xvd": 24.376042641289292,
+      "dp_bar": 0.09999999999990905,
+      "ed": 200.0,
+      "l_build_mm": 808.2432665375023,
+      "l_tuned_mm": 869.0261392723025,
+      "mach": 0.2700428698906754,
+      "rpm": 8500.0,
+      "stinger_ratio": 0.3522907190541549
+    },
+    "input": {
+      "cc": 50,
+      "deck": 0.8,
+      "ex_area": 506.0,
+      "ex_dur": 200.0,
+      "fasature_path": "",
+      "flange_d": 32,
+      "int_duct": 40.0,
+      "overrides": {},
+      "preset": "COPPIA_MEDI",
+      "rod_len": 85.0,
+      "rpm": null,
+      "stroke": 39.2,
+      "t_gas_c": null,
+      "tr_dur": 132.0
+    },
+    "preset": "COPPIA_MEDI",
+    "sezioni": [
+      {
+        "angolo_lato_deg": 2.1,
+        "d_in_mm": 32.0,
+        "d_out_mm": 40.91773916653906,
+        "label": "VINCOLO",
+        "len_mm": 121.6,
+        "nome": "Collettore",
+        "volume_cc": 127.58209097040329
+      },
+      {
+        "angolo_lato_deg": 1.5313244068258742,
+        "d_in_mm": 40.91773916653906,
+        "d_out_mm": 42.95011530101884,
+        "label": "VINCOLO",
+        "len_mm": 38.01247030924856,
+        "nome": "Diffusore 1",
+        "volume_cc": 52.50879517869245
+      },
+      {
+        "angolo_lato_deg": 2.722354501023777,
+        "d_in_mm": 42.95011530101884,
+        "d_out_mm": 50.782558030293885,
+        "label": "VINCOLO",
+        "len_mm": 82.36035233670522,
+        "nome": "Diffusore 2",
+        "volume_cc": 142.40975606695292
+      },
+      {
+        "angolo_lato_deg": 3.743237438907693,
+        "d_in_mm": 50.782558030293885,
+        "d_out_mm": 63.63186749796499,
+        "label": "VINCOLO",
+        "len_mm": 98.19888163222545,
+        "nome": "Diffusore 3",
+        "volume_cc": 253.46617218816817
+      },
+      {
+        "angolo_lato_deg": 4.764120376791609,
+        "d_in_mm": 63.63186749796499,
+        "d_out_mm": 80.0,
+        "label": "VINCOLO",
+        "len_mm": 98.19888163222545,
+        "nome": "Diffusore 4",
+        "volume_cc": 399.49743637371597
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 80.0,
+        "d_out_mm": 80.0,
+        "label": "STIMA",
+        "len_mm": 242.4729799612507,
+        "nome": "Pancia",
+        "volume_cc": 1218.8021320644646
+      },
+      {
+        "angolo_lato_deg": 10.0,
+        "d_in_mm": 80.0,
+        "d_out_mm": 11.273303009732956,
+        "label": "CORRELAZIONE",
+        "len_mm": 194.8842335816383,
+        "nome": "Controcono",
+        "volume_cc": 379.02936782148373
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 11.273303009732956,
+        "d_out_mm": 11.273303009732956,
+        "label": "CORRELAZIONE",
+        "len_mm": 146.55293912652843,
+        "nome": "Stinger",
+        "volume_cc": 14.62806140498146
+      }
+    ],
+    "totali": {
+      "belly_d_mm": 80.0,
+      "belly_len_mm": 242.4729799612507,
+      "d_hend_mm": 40.91773916653906,
+      "flange_d_mm": 32.0,
+      "l_tot_mm": 1022.2807385798221,
+      "stinger_d_mm": 11.273303009732956,
+      "stinger_len_mm": 146.55293912652843,
+      "v_tot_cc": 2587.923812068863
+    },
+    "versione": 18,
+    "warnings": [
+      "Rapporto stinger/flangia 0.35 fuori campo 0.45-0.75.",
+      "Volume pancia 24.4×Vd fuori campo 10-20."
+    ]
+  },
+  "50_STRADA_SPORTIVA": {
+    "checks": {
+      "belly_xvd": 22.32740856239193,
+      "dp_bar": 0.11000000000194632,
+      "ed": 200.0,
+      "l_build_mm": 708.2105865626963,
+      "l_tuned_mm": 768.9934592974965,
+      "mach": 0.2846296493728039,
+      "rpm": 10000.0,
+      "stinger_ratio": 0.3898040474550931
+    },
+    "input": {
+      "cc": 50,
+      "deck": 0.8,
+      "ex_area": 506.0,
+      "ex_dur": 200.0,
+      "fasature_path": "",
+      "flange_d": 32,
+      "int_duct": 40.0,
+      "overrides": {},
+      "preset": "STRADA_SPORTIVA",
+      "rod_len": 85.0,
+      "rpm": null,
+      "stroke": 39.2,
+      "t_gas_c": null,
+      "tr_dur": 132.0
+    },
+    "preset": "STRADA_SPORTIVA",
+    "sezioni": [
+      {
+        "angolo_lato_deg": 2.1,
+        "d_in_mm": 32.0,
+        "d_out_mm": 40.448384473563316,
+        "label": "VINCOLO",
+        "len_mm": 115.2,
+        "nome": "Collettore",
+        "volume_cc": 119.2625007913289
+      },
+      {
+        "angolo_lato_deg": 3.4754527456304314,
+        "d_in_mm": 40.448384473563316,
+        "d_out_mm": 44.780373718958344,
+        "label": "VINCOLO",
+        "len_mm": 35.664448484346565,
+        "nome": "Diffusore 1",
+        "volume_cc": 50.910991804961796
+      },
+      {
+        "angolo_lato_deg": 4.221338576127535,
+        "d_in_mm": 44.780373718958344,
+        "d_out_mm": 56.18738765397243,
+        "label": "VINCOLO",
+        "len_mm": 77.27297171608424,
+        "nome": "Diffusore 2",
+        "volume_cc": 155.334091749301
+      },
+      {
+        "angolo_lato_deg": 4.860669287982195,
+        "d_in_mm": 56.18738765397243,
+        "d_out_mm": 71.85717170544882,
+        "label": "VINCOLO",
+        "len_mm": 92.13315858456197,
+        "nome": "Diffusore 3",
+        "volume_cc": 298.0785701052984
+      },
+      {
+        "angolo_lato_deg": 5.499999999836856,
+        "d_in_mm": 71.85717170544882,
+        "d_out_mm": 89.59999999999998,
+        "label": "VINCOLO",
+        "len_mm": 92.13315858456197,
+        "nome": "Diffusore 4",
+        "volume_cc": 473.48391953797494
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 89.6,
+        "d_out_mm": 89.6,
+        "label": "STIMA",
+        "len_mm": 177.05264664067408,
+        "nome": "Pancia",
+        "volume_cc": 1116.3704281195965
+      },
+      {
+        "angolo_lato_deg": 12.0,
+        "d_in_mm": 89.6,
+        "d_out_mm": 12.47372951856298,
+        "label": "CORRELAZIONE",
+        "len_mm": 181.42528716937395,
+        "nome": "Controcono",
+        "volume_cc": 441.7888710000536
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 12.47372951856298,
+        "d_out_mm": 12.47372951856298,
+        "label": "CORRELAZIONE",
+        "len_mm": 157.16899193389355,
+        "nome": "Stinger",
+        "volume_cc": 19.206551455291947
+      }
+    ],
+    "totali": {
+      "belly_d_mm": 89.6,
+      "belly_len_mm": 177.05264664067408,
+      "d_hend_mm": 40.448384473563316,
+      "flange_d_mm": 32.0,
+      "l_tot_mm": 928.0506631134963,
+      "stinger_d_mm": 12.47372951856298,
+      "stinger_len_mm": 157.16899193389355,
+      "v_tot_cc": 2674.4359245638066
+    },
+    "versione": 18,
+    "warnings": [
+      "Rapporto stinger/flangia 0.39 fuori campo 0.45-0.75.",
+      "Volume pancia 22.3×Vd fuori campo 10-20."
+    ]
+  },
+  "50_TROFEO_PISTA": {
+    "checks": {
+      "belly_xvd": 16.08656057760106,
+      "dp_bar": 0.11999999999943611,
+      "ed": 200.0,
+      "l_build_mm": 619.1062983238754,
+      "l_tuned_mm": 679.8891710586756,
+      "mach": 0.29970066433260906,
+      "rpm": 12500.0,
+      "stinger_ratio": 0.4747248949113754
+    },
+    "input": {
+      "cc": 50,
+      "deck": 0.8,
+      "ex_area": 506.0,
+      "ex_dur": 200.0,
+      "fasature_path": "",
+      "flange_d": 32,
+      "int_duct": 40.0,
+      "overrides": {},
+      "preset": "TROFEO_PISTA",
+      "rod_len": 85.0,
+      "rpm": null,
+      "stroke": 39.2,
+      "t_gas_c": null,
+      "tr_dur": 132.0
+    },
+    "preset": "TROFEO_PISTA",
+    "sezioni": [
+      {
+        "angolo_lato_deg": 0.5,
+        "d_in_mm": 32.0,
+        "d_out_mm": 33.619706661964834,
+        "label": "VINCOLO",
+        "len_mm": 92.8,
+        "nome": "Collettore",
+        "volume_cc": 78.47559664611622
+      },
+      {
+        "angolo_lato_deg": 5.156082285398132,
+        "d_in_mm": 33.619706661964834,
+        "d_out_mm": 40.224801458426214,
+        "label": "VINCOLO",
+        "len_mm": 36.5996794139832,
+        "nome": "Diffusore 1",
+        "volume_cc": 39.29164729451596
+      },
+      {
+        "angolo_lato_deg": 5.282788812034905,
+        "d_in_mm": 40.224801458426214,
+        "d_out_mm": 54.88949935193387,
+        "label": "VINCOLO",
+        "len_mm": 79.29930539696362,
+        "nome": "Diffusore 2",
+        "volume_cc": 141.97720156294923
+      },
+      {
+        "angolo_lato_deg": 5.391394406294996,
+        "d_in_mm": 54.88949935193387,
+        "d_out_mm": 72.73590047342897,
+        "label": "VINCOLO",
+        "len_mm": 94.54917181945662,
+        "nome": "Diffusore 3",
+        "volume_cc": 304.35703254006756
+      },
+      {
+        "angolo_lato_deg": 5.500000000555086,
+        "d_in_mm": 72.73590047342897,
+        "d_out_mm": 90.94399999999999,
+        "label": "VINCOLO",
+        "len_mm": 94.54917181945662,
+        "nome": "Diffusore 4",
+        "volume_cc": 499.4201678444491
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 90.944,
+        "d_out_mm": 90.944,
+        "label": "STIMA",
+        "len_mm": 123.82125966477508,
+        "nome": "Pancia",
+        "volume_cc": 804.328028880053
+      },
+      {
+        "angolo_lato_deg": 14.0,
+        "d_in_mm": 90.944,
+        "d_out_mm": 15.191196637164012,
+        "label": "CORRELAZIONE",
+        "len_mm": 151.9139496947763,
+        "nome": "Controcono",
+        "volume_cc": 393.0618266857164
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 15.191196637164012,
+        "d_out_mm": 15.191196637164012,
+        "label": "CORRELAZIONE",
+        "len_mm": 182.29435964596814,
+        "nome": "Stinger",
+        "volume_cc": 33.04053595502917
+      }
+    ],
+    "totali": {
+      "belly_d_mm": 90.944,
+      "belly_len_mm": 123.82125966477508,
+      "d_hend_mm": 33.619706661964834,
+      "flange_d_mm": 32.0,
+      "l_tot_mm": 855.8268974553795,
+      "stinger_d_mm": 15.191196637164012,
+      "stinger_len_mm": 182.29435964596814,
+      "v_tot_cc": 2293.9520374088966
+    },
+    "versione": 18,
+    "warnings": [
+      "Pancia ridotta da 92.8 a 90.9 mm per rispettare 5.5°/lato."
+    ]
+  },
+  "77_COPPIA_MEDI": {
+    "checks": {
+      "belly_xvd": 16.116639720999153,
+      "dp_bar": 0.09999999999990905,
+      "ed": 200.0,
+      "l_build_mm": 822.9512565723809,
+      "l_tuned_mm": 883.7341293071811,
+      "mach": 0.2712416653244545,
+      "rpm": 8500.0,
+      "stinger_ratio": 0.4362141194658459
+    },
+    "input": {
+      "cc": 77,
+      "deck": 0.8,
+      "ex_area": 506.0,
+      "ex_dur": 200.0,
+      "fasature_path": "",
+      "flange_d": 32,
+      "int_duct": 40.0,
+      "overrides": {},
+      "preset": "COPPIA_MEDI",
+      "rod_len": 85.0,
+      "rpm": null,
+      "stroke": 39.2,
+      "t_gas_c": null,
+      "tr_dur": 132.0
+    },
+    "preset": "COPPIA_MEDI",
+    "sezioni": [
+      {
+        "angolo_lato_deg": 2.1,
+        "d_in_mm": 32.0,
+        "d_out_mm": 40.91773916653906,
+        "label": "VINCOLO",
+        "len_mm": 121.6,
+        "nome": "Collettore",
+        "volume_cc": 127.58209097040329
+      },
+      {
+        "angolo_lato_deg": 1.4487751058045706,
+        "d_in_mm": 40.91773916653906,
+        "d_out_mm": 42.95040570891863,
+        "label": "VINCOLO",
+        "len_mm": 40.18511611278554,
+        "nome": "Diffusore 1",
+        "volume_cc": 55.51038231002636
+      },
+      {
+        "angolo_lato_deg": 2.5756001880970145,
+        "d_in_mm": 42.95040570891863,
+        "d_out_mm": 50.78354432155075,
+        "label": "VINCOLO",
+        "len_mm": 87.06775157770203,
+        "nome": "Diffusore 2",
+        "volume_cc": 150.55350079051775
+      },
+      {
+        "angolo_lato_deg": 3.541450258633395,
+        "d_in_mm": 50.78354432155075,
+        "d_out_mm": 63.63308928507894,
+        "label": "VINCOLO",
+        "len_mm": 103.81154995802933,
+        "nome": "Diffusore 3",
+        "volume_cc": 267.96365875870424
+      },
+      {
+        "angolo_lato_deg": 4.507300329169775,
+        "d_in_mm": 63.63308928507894,
+        "d_out_mm": 80.0,
+        "label": "VINCOLO",
+        "len_mm": 103.81154995802933,
+        "nome": "Diffusore 4",
+        "volume_cc": 422.3380472601152
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 80.0,
+        "d_out_mm": 80.0,
+        "label": "STIMA",
+        "len_mm": 246.88537697171427,
+        "nome": "Pancia",
+        "volume_cc": 1240.9812585169348
+      },
+      {
+        "angolo_lato_deg": 10.0,
+        "d_in_mm": 80.0,
+        "d_out_mm": 13.958851822907068,
+        "label": "CORRELAZIONE",
+        "len_mm": 187.2689815017132,
+        "nome": "Controcono",
+        "volume_cc": 378.0738040426596
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 13.958851822907068,
+        "d_out_mm": 13.958851822907068,
+        "label": "CORRELAZIONE",
+        "len_mm": 181.4650736977919,
+        "nome": "Stinger",
+        "volume_cc": 27.770412132547147
+      }
+    ],
+    "totali": {
+      "belly_d_mm": 80.0,
+      "belly_len_mm": 246.88537697171427,
+      "d_hend_mm": 40.91773916653906,
+      "flange_d_mm": 32.0,
+      "l_tot_mm": 1072.0953997777656,
+      "stinger_d_mm": 13.958851822907068,
+      "stinger_len_mm": 181.4650736977919,
+      "v_tot_cc": 2670.7731547819085
+    },
+    "versione": 18,
+    "warnings": [
+      "Rapporto stinger/flangia 0.44 fuori campo 0.45-0.75."
+    ]
+  },
+  "77_STRADA_SPORTIVA": {
+    "checks": {
+      "belly_xvd": 14.711426197815815,
+      "dp_bar": 0.11000000000194632,
+      "ed": 200.0,
+      "l_build_mm": 718.620485280523,
+      "l_tuned_mm": 779.4033580153232,
+      "mach": 0.28582801622388376,
+      "rpm": 10000.0,
+      "stinger_ratio": 0.48271898091610954
+    },
+    "input": {
+      "cc": 77,
+      "deck": 0.8,
+      "ex_area": 506.0,
+      "ex_dur": 200.0,
+      "fasature_path": "",
+      "flange_d": 32,
+      "int_duct": 40.0,
+      "overrides": {},
+      "preset": "STRADA_SPORTIVA",
+      "rod_len": 85.0,
+      "rpm": null,
+      "stroke": 39.2,
+      "t_gas_c": null,
+      "tr_dur": 132.0
+    },
+    "preset": "STRADA_SPORTIVA",
+    "sezioni": [
+      {
+        "angolo_lato_deg": 2.1,
+        "d_in_mm": 32.0,
+        "d_out_mm": 40.448384473563316,
+        "label": "VINCOLO",
+        "len_mm": 115.2,
+        "nome": "Collettore",
+        "volume_cc": 119.2625007913289
+      },
+      {
+        "angolo_lato_deg": 2.8819135791465307,
+        "d_in_mm": 40.448384473563316,
+        "d_out_mm": 44.22063490785507,
+        "label": "VINCOLO",
+        "len_mm": 37.46672498449775,
+        "nome": "Diffusore 1",
+        "volume_cc": 52.77301901892617
+      },
+      {
+        "angolo_lato_deg": 3.846471734236431,
+        "d_in_mm": 44.22063490785507,
+        "d_out_mm": 55.13656821254096,
+        "label": "VINCOLO",
+        "len_mm": 81.17790413307846,
+        "nome": "Diffusore 2",
+        "volume_cc": 157.98298267857226
+      },
+      {
+        "angolo_lato_deg": 4.67323586717063,
+        "d_in_mm": 55.13656821254096,
+        "d_out_mm": 70.96055101248868,
+        "label": "VINCOLO",
+        "len_mm": 96.78903954328585,
+        "nome": "Diffusore 3",
+        "volume_cc": 303.76670640972554
+      },
+      {
+        "angolo_lato_deg": 5.50000000010483,
+        "d_in_mm": 70.96055101248868,
+        "d_out_mm": 89.59999999999998,
+        "label": "VINCOLO",
+        "len_mm": 96.78903954328585,
+        "nome": "Diffusore 4",
+        "volume_cc": 492.13060611575975
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 89.6,
+        "d_out_mm": 89.6,
+        "label": "STIMA",
+        "len_mm": 179.65512132013075,
+        "nome": "Pancia",
+        "volume_cc": 1132.7798172318178
+      },
+      {
+        "angolo_lato_deg": 12.0,
+        "d_in_mm": 89.6,
+        "d_out_mm": 15.447007389315505,
+        "label": "CORRELAZIONE",
+        "len_mm": 174.43120087207978,
+        "nome": "Controcono",
+        "volume_cc": 440.71425529475414
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 15.447007389315505,
+        "d_out_mm": 15.447007389315505,
+        "label": "CORRELAZIONE",
+        "len_mm": 194.63229310537537,
+        "nome": "Stinger",
+        "volume_cc": 36.47484788458175
+      }
+    ],
+    "totali": {
+      "belly_d_mm": 89.6,
+      "belly_len_mm": 179.65512132013075,
+      "d_hend_mm": 40.448384473563316,
+      "flange_d_mm": 32.0,
+      "l_tot_mm": 976.141323501734,
+      "stinger_d_mm": 15.447007389315505,
+      "stinger_len_mm": 194.63229310537537,
+      "v_tot_cc": 2735.8847354254663
+    },
+    "versione": 18,
+    "warnings": []
+  },
+  "77_TROFEO_PISTA": {
+    "checks": {
+      "belly_xvd": 10.965515249791343,
+      "dp_bar": 0.11999999999943611,
+      "ed": 200.0,
+      "l_build_mm": 624.1715061015838,
+      "l_tuned_mm": 684.954378836384,
+      "mach": 0.300909562704775,
+      "rpm": 12500.0,
+      "stinger_ratio": 0.5879335254841016
+    },
+    "input": {
+      "cc": 77,
+      "deck": 0.8,
+      "ex_area": 506.0,
+      "ex_dur": 200.0,
+      "fasature_path": "",
+      "flange_d": 32,
+      "int_duct": 40.0,
+      "overrides": {},
+      "preset": "TROFEO_PISTA",
+      "rod_len": 85.0,
+      "rpm": null,
+      "stroke": 39.2,
+      "t_gas_c": null,
+      "tr_dur": 132.0
+    },
+    "preset": "TROFEO_PISTA",
+    "sezioni": [
+      {
+        "angolo_lato_deg": 0.5,
+        "d_in_mm": 32.0,
+        "d_out_mm": 33.619706661964834,
+        "label": "VINCOLO",
+        "len_mm": 92.8,
+        "nome": "Collettore",
+        "volume_cc": 78.47559664611622
+      },
+      {
+        "angolo_lato_deg": 5.221272949710452,
+        "d_in_mm": 33.619706661964834,
+        "d_out_mm": 40.49327503916251,
+        "label": "VINCOLO",
+        "len_mm": 37.60918990996477,
+        "nome": "Diffusore 1",
+        "volume_cc": 40.67765036610321
+      },
+      {
+        "angolo_lato_deg": 5.323961862710562,
+        "d_in_mm": 40.49327503916251,
+        "d_out_mm": 55.680584416461045,
+        "label": "VINCOLO",
+        "len_mm": 81.48657813825702,
+        "nome": "Diffusore 2",
+        "volume_cc": 149.21935810061933
+      },
+      {
+        "angolo_lato_deg": 5.4119809309963705,
+        "d_in_mm": 55.680584416461045,
+        "d_out_mm": 74.08967565291694,
+        "label": "VINCOLO",
+        "len_mm": 97.15707393407567,
+        "nome": "Diffusore 3",
+        "volume_cc": 323.41353165670614
+      },
+      {
+        "angolo_lato_deg": 5.499999999282178,
+        "d_in_mm": 74.08967565291694,
+        "d_out_mm": 92.8,
+        "label": "VINCOLO",
+        "len_mm": 97.15707393407567,
+        "nome": "Diffusore 4",
+        "volume_cc": 533.5547842451593
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 92.8,
+        "d_out_mm": 92.8,
+        "label": "STIMA",
+        "len_mm": 124.83430122031676,
+        "nome": "Pancia",
+        "volume_cc": 844.3446742339335
+      },
+      {
+        "angolo_lato_deg": 14.0,
+        "d_in_mm": 92.8,
+        "d_out_mm": 18.81387281549125,
+        "label": "CORRELAZIONE",
+        "len_mm": 148.37107412889287,
+        "nome": "Controcono",
+        "volume_cc": 416.0805861658174
+      },
+      {
+        "angolo_lato_deg": 0,
+        "d_in_mm": 18.81387281549125,
+        "d_out_mm": 18.81387281549125,
+        "label": "CORRELAZIONE",
+        "len_mm": 225.76647378589502,
+        "nome": "Stinger",
+        "volume_cc": 62.763295485667236
+      }
+    ],
+    "totali": {
+      "belly_d_mm": 92.8,
+      "belly_len_mm": 124.83430122031676,
+      "d_hend_mm": 33.619706661964834,
+      "flange_d_mm": 32.0,
+      "l_tot_mm": 905.1817650514777,
+      "stinger_d_mm": 18.81387281549125,
+      "stinger_len_mm": 225.76647378589502,
+      "v_tot_cc": 2448.529476900122
+    },
+    "versione": 18,
+    "warnings": []
+  }
+}
